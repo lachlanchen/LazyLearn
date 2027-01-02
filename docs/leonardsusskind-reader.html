@@ -124,19 +124,27 @@
 
         <aside class="reader-collection-path" aria-labelledby="reader-collection-title">
           <div>
-            <p class="eyebrow">Your own lecture</p>
-            <h2 id="reader-collection-title">Want to study one lecture in two languages?</h2>
+            <p class="eyebrow">Reading in two languages</p>
+            <h2 id="reader-collection-title">What does the equation mean in words?</h2>
             <p>
-              These notes show what becomes possible when a lecture is tied to time. I made a
-              small working sample with a corrected transcript, bilingual subtitles, an
-              editable study edition, and a source manifest. The sample is free to inspect;
-              the fixed USD 250 service begins with a fit check.
+              Cover the sentence below an equation and explain the symbols aloud. Then
+              uncover the sentence. What did you leave out? In multilingual volumes,
+              choose two languages in Bunko’s Settings to compare the explanations.
+            </p>
+            <p>
+              The PDFs and web reader are free. To take a book offline, download the PDF
+              or use our paid Bunko app on the
+              <a href="https://apps.apple.com/app/id6815137919">App Store</a> or
+              <a href="https://play.google.com/store/apps/details?id=art.lazying.bunko">Google Play</a>.
             </p>
           </div>
           <a
             class="pdf-reader-link reader-collection-link"
-            href="https://lazying.art/lecture-pack/?utm_source=leonardsusskind_reader&amp;utm_medium=owned_reader&amp;utm_campaign=bilingual_lecture_pack_pilot&amp;utm_content=reader_footer"
-            >See the lecture-pack sample</a
+            id="parallel-edition"
+            href="https://lachlan.lazying.art/Bunko/"
+            target="_blank"
+            rel="noopener"
+            >Read free in Bunko</a
           >
         </aside>
       </section>
@@ -164,6 +172,7 @@
         const mobile = new URL("https://lachlan.lazying.art/Bunko/");
         mobile.searchParams.set("book", book.bunko);
         document.getElementById("bunko-edition").href = mobile.href;
+        document.getElementById("parallel-edition").href = mobile.href;
         document.getElementById("mobile-edition").hidden = false;
       }
       let published = {};
